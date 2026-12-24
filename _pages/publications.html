@@ -1,0 +1,11 @@
+---
+layout: archive
+title: "Publications"
+permalink: /publications/
+author_profile: true
+---
+
+{% for category in site.publication_category %}
+<h2>{{ category[1].title }}</h2>
+{% for post in site.publications reversed %}{% if post.category == category[0] %}{% include pub.html p=post notes=true %}{% endif %}{% endfor %}
+{% endfor %}

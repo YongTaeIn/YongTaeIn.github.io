@@ -1,0 +1,13 @@
+---
+layout: archive
+title: "Projects"
+permalink: /projects/
+author_profile: true
+---
+
+{% assign projects = site.portfolio | sort: "order" %}
+{% assign groups = "The Seoul Institute|DoubleT Co., Ltd.|AISL, Sejong University" | split: "|" %}
+{% for g in groups %}
+<h2>{{ g }}</h2>
+{% for p in projects %}{% if p.org == g %}{% include project.html p=p %}{% endif %}{% endfor %}
+{% endfor %}

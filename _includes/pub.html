@@ -1,0 +1,8 @@
+{% include base_path %}
+{% assign p = include.p %}
+<div class="pub">
+  <p class="pub__title">{% if p.paperurl %}<a href="{{ p.paperurl }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
+  {% if p.authors %}<p>{{ p.authors }}</p>{% endif %}
+  <p>{{ p.venue }}{% if p.oral %} · <span class="pub__oral">Oral</span>{% endif %}</p>
+  {% if include.notes and p.note %}<p class="pub__note">{{ p.note }}</p>{% endif %}
+</div>

@@ -1,0 +1,59 @@
+---
+---
+
+/*
+ * This file controls what is imported from /_sass
+ *
+ * Note that the files are processed in the order they are imported, so they are partly
+   sorted by the dependencies. Also, the first two lines of the file are required by Jekyll.
+ */
+
+@import
+    "vendor/breakpoint/breakpoint",
+
+    "themes",
+    "theme/{{ site.site_theme | default: 'default' | append: '_light' }}",
+    "theme/{{ site.site_theme | default: 'default' | append: '_dark' }}",
+
+    "include/mixins",
+    "vendor/susy/susy",
+
+    "layout/reset",
+    "layout/base",
+
+    "include/utilities",
+    "layout/tables",
+    "layout/buttons",
+    "layout/notices",
+    "layout/masthead",
+    "layout/navigation",
+    "layout/footer",
+    "syntax",
+
+    "layout/forms",
+
+    "layout/page",
+    "layout/archive",
+    "layout/sidebar"
+;
+
+/* Site additions */
+body { word-break: keep-all; overflow-wrap: break-word; }
+.archive__item-title, .archive__item p { hyphens: none; }
+.author__urls-wrapper .author__urls { white-space: normal; }
+body { min-height: 100vh; }
+.page__footer { position: absolute; bottom: 0; }
+.page__footer .social-icons i { color: inherit; }
+.page__footer, .page__footer a, .page__footer-copyright { color: var(--global-text-color); }
+.page__footer-copyright { opacity: .8; }
+.pub { margin: 0 0 1.5em; }
+.pub__title { margin: 0 0 .2em; font-size: 1em; font-weight: 700; line-height: 1.45; }
+.pub p { margin: 0; font-size: .9em; line-height: 1.6; }
+.pub .pub__note { margin-top: .2em; }
+.pub__oral { font-weight: 700; color: var(--global-base-color); }
+.entry { margin: 0 0 1.2em; }
+.entry p { margin: 0; font-size: .95em; line-height: 1.6; }
+.entry ul { margin: .2em 0 0; font-size: .95em; }
+.entry__head { display: flex; justify-content: space-between; gap: 1.5em; align-items: baseline; }
+.entry__head span { flex: none; font-size: .85em; }
+@media (max-width: 600px) { .entry__head { display: block; } .entry__head span { display: block; } }

@@ -1,0 +1,10 @@
+# Links in the top menu. Add, remove, or reorder them here.
+main:
+  - title: "Publications"
+    url: /publications/
+
+  - title: "Projects"
+    url: /projects/
+
+  - title: "CV"
+    url: /cv/

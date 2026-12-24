@@ -1,0 +1,8 @@
+{% assign p = include.p %}
+<div class="entry">
+  <div class="entry__head"><strong>{{ p.title }}</strong><span>{{ p.period }}</span></div>
+  <p>{{ p.title_ko }}</p>
+  {% if p.funder %}<p>{% if p.lead %}<strong>Project lead</strong> · {% endif %}Funded by {{ p.funder }}</p>{% endif %}
+  {% if p.summary %}<p>{{ p.summary }}</p>{% endif %}
+  {% if p.outcomes %}<p>Outcomes: {{ p.outcomes }}</p>{% endif %}
+</div>
