@@ -36,21 +36,21 @@ $sidebar-screen-min-width   : 1024px;
 
 /* Dark theme for the site */
 html[data-theme="dark"] {
-    --global-base-color                 : #{$primary-color};
-    --global-bg-color                   : #{$background};
-    --global-footer-bg-color            : #{$background};
-    --global-border-color               : #{$light-gray};
-    --global-dark-border-color          : #{$background-light};
+    --global-base-color                 : #8cc2ff;
+    --global-bg-color                   : #1c2128;
+    --global-footer-bg-color            : #161b22;
+    --global-border-color               : #3d444d;
+    --global-dark-border-color          : #59636e;
     --global-code-background-color      : #fafafa;
     --global-code-text-color            : #{$darker-gray};
     --global-fig-caption-color          : #{$light-gray};
-    --global-link-color                 : #{$link};
-    --global-link-color-hover           : #{$link-dark};
-    --global-link-color-visited         : #{$link-light};
-    --global-masthead-link-color        : #{$text};
-    --global-masthead-link-color-hover  : #{$primary-color};
-    --global-text-color                 : #{$text};
-    --global-text-color-light           : #f3f3f3;
+    --global-link-color                 : #8cc2ff;
+    --global-link-color-hover           : #b9daff;
+    --global-link-color-visited         : #8cc2ff;
+    --global-masthead-link-color        : #e2e6ea;
+    --global-masthead-link-color-hover  : #8cc2ff;
+    --global-text-color                 : #e2e6ea;
+    --global-text-color-light           : #aab4bf;
     --global-thead-color                : #{$background-lighter};
 }
 

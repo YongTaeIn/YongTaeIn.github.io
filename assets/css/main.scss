@@ -46,9 +46,20 @@ body { min-height: 100vh; }
 .page__footer .social-icons i { color: inherit; }
 .page__footer, .page__footer a, .page__footer-copyright { color: var(--global-text-color); }
 .page__footer-copyright { opacity: .8; }
-.pub { margin: 0 0 1.5em; }
+body { line-height: 1.65; }
+h1, h2, h3 { color: var(--global-text-color); }
+.page__content, .archive > h2, .pub, .entry { max-width: 830px; }
+.archive h2, .page__content h2 { margin-top: 2em; margin-bottom: .8em; padding-bottom: .35em; border-bottom: 1px solid var(--global-border-color); }
+.page__content h3 { margin: 1.8em 0 .9em; font-size: 1.05em; }
+.page__content li { margin-bottom: .45em; }
+.author__content .author__bio, .author__urls li { line-height: 1.55; }
+.pub { margin: 0 0 1.6em; }
 .pub__title { margin: 0 0 .2em; font-size: 1em; font-weight: 700; line-height: 1.45; }
-.pub p { margin: 0; font-size: .9em; line-height: 1.6; }
+.pub__title a { text-decoration: none; }
+.pub__title a:hover { text-decoration: underline; }
+.pub p { margin: 0; font-size: .94em; line-height: 1.6; }
+.pub p.pub__title { font-size: 1em; }
+.pub .pub__venue, .entry__head span { color: var(--global-text-color-light); }
 .pub .pub__note { margin-top: .2em; }
 .pub__oral { font-weight: 700; color: var(--global-base-color); }
 .entry { margin: 0 0 1.2em; }
