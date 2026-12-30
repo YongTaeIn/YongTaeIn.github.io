@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Taein Yong"
 title_separator          : "-"
 name                     : &name "Taein Yong"
-description              : &description "Taein Yong is a researcher at The Seoul Institute working on AIoT, human-robot interaction, and real-world AI."
+description              : &description "Taein Yong is a researcher at The Seoul Institute working on applied machine learning, AIoT, robotic systems, and human-robot interaction."
 url                      : https://yongtaein.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,7 +26,7 @@ author:
   avatar           : "profile.png"
   name             : "Taein Yong (용태인)"
   pronouns         : # example: "she/her"  
-  bio              : "Real-world AI deployment, AIoT and industrial IoT systems, human-robot interaction"
+  bio              : "Applied Machine Learning, AIoT, Robotic Systems, Human-Robot Interaction"
   location         : "Seoul, Korea"
   employer         : "The Seoul Institute"
   uri              : # URL
