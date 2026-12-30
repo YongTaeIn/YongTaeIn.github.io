@@ -59,7 +59,7 @@ Applied Machine Learning · Artificial Intelligence of Things (AIoT) · Robotic 
 
 {% for post in site.publications reversed %}{% if post.category == "patents" %}{% include pub.html p=post %}{% endif %}{% endfor %}
 
-## Awards
+## Awards & Honors
 
 {% include awards.html %}
 
