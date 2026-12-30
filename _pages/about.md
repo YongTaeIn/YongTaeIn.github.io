@@ -21,6 +21,7 @@ My research is about AIoT systems that operate in the real world: battery life p
 
 **2026**
 
+* **Dec:** Received a team commendation from the President of The Seoul Institute as a member of the AX (AI Transformation) Group (Best Award, Administrative and Management Innovation).
 * **Apr:** Joined the AI & Big Data Lab at The Seoul Institute as a researcher.
 * **Feb:** Our paper on [collision prevention in worksites](https://ieeexplore.ieee.org/abstract/document/11454180/) was presented at ICAIIC 2026 (oral).
 
