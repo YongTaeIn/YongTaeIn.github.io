@@ -48,12 +48,20 @@ Applied Machine Learning · Artificial Intelligence of Things (AIoT) · Robotic 
 * **Nov:** Won the Best User App Prize at the 6th Mobius International Developer Competition as team leader.
 * **Jan:** Joined AISL at Sejong University as an undergraduate research intern.
 
-## Publications and patents
+## Publications
 
-{% for category in site.publication_category %}
+{% for category in site.publication_category %}{% if category[0] != "patents" %}
 <h3>{{ category[1].title }}</h3>
 {% for post in site.publications reversed %}{% if post.category == category[0] %}{% include pub.html p=post notes=true %}{% endif %}{% endfor %}
-{% endfor %}
+{% endif %}{% endfor %}
+
+## Patents
+
+{% for post in site.publications reversed %}{% if post.category == "patents" %}{% include pub.html p=post %}{% endif %}{% endfor %}
+
+## Awards
+
+{% include awards.html %}
 
 ## Contact
 
